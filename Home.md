@@ -7,9 +7,9 @@ By default, Dionysus will ask for Administrator permissions, and it is highly re
 Please refer to the read-me for some features you can configure. In order to take advantage of all of Plasma's features, please configure your settings "<-- (link)".
 
 ## Documentation Syntax
-`*` - prefix
-`< >` - required parameter
-`[ ]` - optional parameter
-`< thing1 | thing2>` - select one of the given options 
+`*` - prefix <br />
+`< >` - required parameter <br />
+`[ ]` - optional parameter <br />
+`< thing1 | thing2>` - select one of the given options <br />
 
 **NOTICE: This page is still under construction**
