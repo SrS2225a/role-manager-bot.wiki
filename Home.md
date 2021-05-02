@@ -1,0 +1,15 @@
+# Welcome to the Dionysus Bot wiki page!
+## Getting Started
+The first step is to make sure Dionysus is actually in your server! You can invite Dionysus to servers if you have Manage Server permissions on with this [link](https://discord.com/oauth2/authorize?client_id=437447118127366154&permissions=0&scope=bot).
+By default, Dionysus will ask for Administrator permissions, and it is highly recommended that you grant them. You may also customize Plasma's permissions by editing the Dionysus role. 
+
+## Configuration
+Please refer to the read-me for some features you can configure. In order to take advantage of all of Plasma's features, please configure your settings "<-- (link)".
+
+## Documentation Syntax
+`*` - prefix
+`< >` - required parameter
+`[ ]` - optional parameter
+`< thing1 | thing2>` - select one of the given options 
+
+**NOTICE: This page is still under construction**
