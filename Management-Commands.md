@@ -1,4 +1,3 @@
-# Management Commands
 
 **This Page is for the number of settings you can configure just for your server with Dionysus!**
 
