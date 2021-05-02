@@ -6,17 +6,17 @@ The server permission `manage_server` or `administrator` is required to run thes
 ## General
 | Command                   | Syntax                                                                    | Example
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
-| *announce \<channel>      | Sets what channel broadcast messages should be sent to                    | *announce broadcasts              |
+| *announce \<channel>      | Sets what channel broadcast messages should be sent to                    | *announce #broadcasts             |
 | *invite \<amount> \<role> | Adds an invite reward based on how many users were invited by the inviter | *invite 5 inviter                 |
 | *booster \<day> \<role>   | Adds an booster reward based on how long a booster boosted the server for | *booster 120 super booster        |
-| *livestream \<role>       | Sets what role to give when someone is streaming or live                  | *livestream live                  |
-| *suggestions \<channel>   | Sets what channel server suggestions should be sent to                    | *suggestions suggestions          |
+| *livestream \<role>       | Sets what role to give when someone is streaming or live                  | *livestream #live                 |
+| *suggestions \<channel>   | Sets what channel server suggestions should be sent to                    | *suggestions #suggestions         |
 <br />
 
 ## Custom
 | Command                   | Syntax                                                                    | Example |
 | ------------------------- | ------------------------------------------------------------------------- | ------- |
-| *custom \<type> \<role> \<position> \<amount> \<removal> \[tag] | Sets who can create an custom role or channel upon getting the defined role | *custom role booster ----- 0 true |
+| *custom \<type> \<role> \<position> \<amount> \<removal> \[tag] | Sets who can create an custom role or channel upon getting the defined role | *custom role #booster ----- 0 true |
 
 You can supply the type argument with any of the listed options to specify the custom type a member can create <br />
 `role` :- Allows the member to create a custom role <br />
