@@ -37,10 +37,16 @@ If you want the custom role to be deleted from them as soon as they lose the set
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
 | *flags <flag> <role>        | Sets what role to give automatically depending on what flags the member has | *flags staff Discord Employee      |
 
-The following flags are supported <br />
+The following flags are supported: <br />
 `staff` - If the user is a Discord Employee <br />
 `partner` - If the user is a Discord Partner <br />
 `hypesquad` - If the user is a HypeSquad Events Member <br />
 `bug_hunter` - If the user is a Bug Hunter <br />
 `hypesquad_bravery` - If the user is a HypeSquad Bravery member <br />
 `hypesquad_brillince` - If the user is a HypeSquad Brillince member <br />
+`hypesquad_balance` - If the user is a HypeSquad Balance member <br />
+`early_supporter` - If the user is a Early Suporter <br />
+`system` - If the user is a system user (i.e. represents Discord officially) <br />
+`bug_hunter_level_2` - If the user is a Bug Hunter Level 2 <br />
+`verified_bot` - If the user is a verified bot <br />
+`verified_bot_developer` - If the user is a Early Verified Bot Developer <br />
