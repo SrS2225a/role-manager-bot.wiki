@@ -50,3 +50,19 @@ The following flags are supported: <br />
 `bug_hunter_level_2` - If the user is a Bug Hunter Level 2 <br />
 `verified_bot` - If the user is a verified bot <br />
 `verified_bot_developer` - If the user is a Early Verified Bot Developer <br />
+
+## applications
+| Command                   | Description                                                               | Example                           |
+| ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
+| *applications \<type> \<channel \| role \| text> | Lets you set up member server applications | *applications question Some Question |
+
+You can supply the type argument with any of the listed options to specify the following: <br />
+`question` - Allows you to add a question. You may also append --edit=<number> at the end to edit a question; number being the question number to edit <br />
+``
+
+ 
+
+## Leveling
+| Command                   | Description                                                               | Example                           |
+| ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
+| *leveling \<type> \<main> \[number]| Sets up server leveling                                           | *leveling ranking 5 Level 5      |
