@@ -53,7 +53,7 @@ The following flags are supported: <br />
 `verified_bot` - If the user is a verified bot <br />
 `verified_bot_developer` - If the user is a Early Verified Bot Developer <br />
 
-## applications
+## Applications
 | Command                   | Description                                                               | Example                           |
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
 | *applications \<type> \<main: channel \| role \| text> | Lets you set up member server applications|*applications question Some Question  |
