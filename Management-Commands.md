@@ -3,6 +3,8 @@
 
 The server permission `manage_server` or `administrator` is required to run these commands.
 
+To remove a setting, rerun the command with your previous one. You can always use the `*settings` command to see which ones are set.
+
 ## General
 | Command                   | Description                                                               | Example                           |
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
@@ -54,15 +56,25 @@ The following flags are supported: <br />
 ## applications
 | Command                   | Description                                                               | Example                           |
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
-| *applications \<type> \<channel \| role \| text> | Lets you set up member server applications | *applications question Some Question |
+| *applications \<type> \<main: channel \| role \| text> | Lets you set up member server applications|*applications question Some Question  |
 
 You can supply the type argument with any of the listed options to specify the following: <br />
-`question` - Allows you to add a question. You may also append --edit=<number> at the end to edit a question; number being the question number to edit <br />
-``
-
- 
+`question` - Allows you to add a question. You may also append -edit=\<number> at the end to edit a question; number being the question number to edit <br />
+`role` - The role to give when a member is accepted for their application <br />
+`require` - The role needed for a member to create an application <br />
+`channel` - The channel to send applicants to. To disable applications, remove the channel applications will be sent to <br />
+`accept` - The message to send to the user when their application is accepted. Default is "Congrats! You been accepted." <br />
+`deny` - The message to send to the user when their application is denied. Default is "Oh no! You been denied." <br />
 
 ## Leveling
 | Command                   | Description                                                               | Example                           |
 | ------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
-| *leveling \<type> \<main> \[number]| Sets up server leveling                                           | *leveling ranking 5 Level 5      |
+| *leveling \<type> \<main: channel \| role \| text> \[value]| Sets up server leveling                  | *leveling ranking 5 Level 5       |
+
+
+You can supply the type argument with any of the listed options to specify the following: <br />
+`blacklist` - Adds what channel or role cannot level up from <br />
+`multiplier` - Sets what channel or role should gain extra XP <br />
+`weight` - Sets how much XP should be weighted. You can optionally main as `difficulty` to set how hard it is to level up, and `message` for the message weight or `voice` for the voice weight <br />
+`behavior` - Sets if level roles should "stack" on each other <br />
+`ranking` - Sets a level role
