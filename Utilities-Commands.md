@@ -9,7 +9,7 @@
 | *endgiveaway \<message>       | Ends a running giveaway                                                 | *endgiveaway 839655906202353672 |
 | *rerollgiveaway \<message>    | Re-rolls the selected winners for the giveaway                          | *rerollgiveaway 839655928478957589 |
 
-## reminders
+## Reminders
 | Command                                    | Description                       | Example                        | 
 |--------------------------------------------|-----------------------------------|--------------------------------|
 | *remind \<type> \[duration] \[description] | Sets a reminder with a given time | *remind dm 10m Drink some milk |
