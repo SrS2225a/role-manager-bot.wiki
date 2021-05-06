@@ -27,5 +27,3 @@ You can supply the type argument with any of the listed options to specify the f
 | *endpoll \<messsage>                                         | Ends a running poll | *endpoll 839654358740238337                                                      |
 
 You can supply the multiple argument with `true` if you want your members to be able to pick multiple options, otherwise set it to `false` if you don't
-
-## Giveaways
