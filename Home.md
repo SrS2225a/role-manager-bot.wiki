@@ -11,5 +11,3 @@ Please refer to the read-me for some features you can configure. In order to tak
 `< >` - required parameter <br />
 `[ ]` - optional parameter <br />
 `< thing1 | thing2>` - select one of the given options <br />
-
-**NOTICE: This page is still under construction**
