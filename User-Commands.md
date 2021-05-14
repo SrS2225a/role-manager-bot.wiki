@@ -44,3 +44,10 @@ You can supply the type argument with any of the listed options to specify what 
 `voice` - Creates a custom voice channel <br />
 
 Additionally, with givecstom, supply action with `add` to add your custom role/channel to the specified user, and `remove` to remove it
+
+## Members
+| Command              | Description                                     | Example        |
+|----------------------|-------------------------------------------------|----------------|
+| *members \[argument] | Displays Joins and Leaves over a 1 month period | *members joins | 
+
+You can optionally supply the type argument with `joins` to just view joins, or `leaves` to just view leaves 
