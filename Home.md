@@ -1,6 +1,6 @@
 # Welcome to the Dionysus Bot wiki page!
 ## Getting Started
-The first step is to make sure Dionysus is actually in your server! You can invite Dionysus to servers if you have Manage Server permissions with this [link](https://discord.com/oauth2/authorize?client_id=437447118127366154&permissions=0&scope=bot).
+The first step is to make sure Dionysus is actually in your server! You can invite Dionysus to servers if you have Manage Server permissions with this [link](https://discord.com/oauth2/authorize?client_id=437447118127366154&permissions=8&scope=bot).
 By default, Dionysus will ask for Administrator permissions, and it is highly recommended that you grant them. You may also customize Dionysus's permissions by editing the Dionysus role. 
 
 ## Configuration
