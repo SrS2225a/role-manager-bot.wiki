@@ -76,5 +76,5 @@ You can supply the type argument with any of the listed options to specify the f
 `blacklist` - Adds what channel or role cannot level up from <br />
 `multiplier` - Sets what channel or role should gain extra XP <br />
 `weight` - Sets how much XP should be weighted. You can optionally set main as `difficulty` to set how hard it is to level up, and `message` for the message weight or `voice` for the voice weight <br />
-`behavior` - Sets if level roles should "stack" on each other <br />
+`behavior` - Sets if level roles should "stack" on each other and/or delete the users levels upon leaving the guild. You can set main to `keep` for level roles behavior or `clear` for user levels behavior <br />
 `ranking` - Sets a level role
