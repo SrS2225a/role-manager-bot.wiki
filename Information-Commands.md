@@ -9,6 +9,7 @@
 | *roleinfo \<role>       | Shows info about a role               | *roleinfo Mods        |
 | *userinfo \[member]     | Shows info about a user               | *userinfo @Eris#0692  |
 | *roles                  | Shows a list of all roles in a server | *roles                |
+| *settings \[suggest]    | Lists your configured bot settings for your server | *settings suggest |
 
 ## List Members
 | Command                 | Description                     | Example               |
