@@ -15,7 +15,8 @@ To remove a setting, rerun the command with your previous one. You can always us
 | *suggestions \<channel>   | Sets what channel server suggestions should be sent to                    | *suggestions #suggestions         |
 | *voice \<channel> <role>  | Sets what role to give and remove depending on the user joining the set voice channel | *voice #AFK sleep  |
 | *clubs \<channel> \<category> \<role> \[give] | Sets what members are allowed to create clubs  | *clubs clubs general staff |
-| *overwrites \<channel> \<role> | Sets if defined channel overwrites should be given back if the member rejoins by a set role for selected channel | *overwrites #staff-team <3
+| *overwrites \<channel> \<role> | Sets if defined channel overwrites should be given back if the member rejoins by a set role for selected channel | *overwrites #staff-team <3 |
+| *partnership <channel> <role> [reward] [amount] | Allows you to set an partnership reward based on how many partnerships were completed | *partnership #partners pm
 <br />
 
 ## Custom
