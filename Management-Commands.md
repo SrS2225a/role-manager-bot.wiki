@@ -19,6 +19,13 @@ To remove a setting, rerun the command with your previous one. You can always us
 | *partnership \<channel> \<role> \[reward] \[amount] | Allows you to set an partnership reward based on how many partnerships were completed | *partnership #partners pm
 <br />
 
+## Command
+| Command                         | Description                                   | Example                |
+|---------------------------------|-----------------------------------------------|------------------------|
+| *command \<argument> \<command> | Allows you to disable/enable a command or cog | *command disable prefix |
+
+Supply argument with `disable` to disable a command, or `enable` to enable it
+
 ## Custom
 | Command                   | Description                                                                    | Example |
 | ------------------------- | ------------------------------------------------------------------------- | ------- |
