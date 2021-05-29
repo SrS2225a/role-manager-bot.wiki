@@ -4,6 +4,7 @@
 | Command                       | Description                                                             | Example                       |
 |-------------------------------|-------------------------------------------------------------------------|-------------------------------|
 | *say \<channel> \<message>    | Sends a message to the defined channel, as though it was sent by the bot | *say #general test            |
+| *prefix \[prefix]               | Views or sets a prefix                                                   | *prefix &                      |
 | *updaterank \<member> \<rank> | Updates someones rank for the leveling system                           | *updaterank Calcium#7102 1000 |
 | *creategiveaway  \<name> \<winners> \<duration> \[requirement] | Create and host your own giveaway      | *creategiveaway "$10 Nitro" 2 24h |
 | *endgiveaway \<message>       | Ends a running giveaway                                                 | *endgiveaway 839655906202353672 |
