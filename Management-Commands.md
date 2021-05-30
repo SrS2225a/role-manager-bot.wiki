@@ -29,7 +29,7 @@ Supply argument with `disable` to disable a command, or `enable` to enable it
 ## Custom
 | Command                   | Description                                                                    | Example |
 | ------------------------- | ------------------------------------------------------------------------- | ------- |
-| *custom \<type> \<role> \<position> \<amount> \<removal> \[tag] | Sets who can create an custom role or channel upon getting the defined role | *custom role #booster ----- 0 true |
+| *custom \<type> \<role> \<position> \<amount> \<removal> \[tag] | Sets who can create an custom role or channel upon getting the defined role | *custom role booster ----- 0 true |
 
 You can supply the type argument with any of the listed options to specify the custom type a member can create: <br />
 `role` - Allows the member to create a custom role <br />
